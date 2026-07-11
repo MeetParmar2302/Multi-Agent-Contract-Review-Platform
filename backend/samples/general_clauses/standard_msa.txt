@@ -1,0 +1,63 @@
+MASTER SERVICES AGREEMENT
+
+This Master Services Agreement ("Agreement") is entered into by and between the service provider ("Provider") and the customer ("Customer") and governs the provision of services described in one or more Statements of Work or Order Forms referencing this Agreement.
+
+1. SERVICES
+Provider shall perform the services described in each mutually executed Statement of Work ("SOW") in a professional and workmanlike manner consistent with generally accepted industry standards. Each SOW forms part of this Agreement.
+
+2. TERM AND TERMINATION
+This Agreement begins on the Effective Date and continues until terminated. Either Party may terminate this Agreement or any SOW for convenience upon thirty (30) days' prior written notice, or immediately for the other Party's material breach that remains uncured for fifteen (15) days after written notice. Upon termination, Customer shall pay for services performed through the effective date of termination.
+
+3. PAYMENT TERMS
+Customer shall pay undisputed invoices within thirty (30) days of the invoice date. Fees are stated in the applicable SOW. Late undisputed amounts may accrue interest at the lower of 1% per month or the maximum rate permitted by law. Each Party bears its own taxes based on its net income, and Customer is responsible for applicable sales, use, value-added, and similar transaction taxes, excluding taxes on Provider's net income.
+
+4. CONFIDENTIALITY
+Each Party shall protect the other's Confidential Information using at least a reasonable degree of care and shall use it only to perform under this Agreement. These obligations survive termination for three (3) years.
+
+5. INTELLECTUAL PROPERTY
+Each Party retains ownership of its pre-existing intellectual property. Unless otherwise stated in a SOW, deliverables created specifically for Customer are assigned to Customer upon full payment, while Provider retains ownership of its tools, methodologies, and pre-existing materials, and grants Customer a license to use them as embedded in the deliverables.
+
+6. WARRANTY
+Provider warrants that the services will be performed in a professional manner. Except as expressly stated, the services are provided "as is" and each Party disclaims all other warranties, express or implied, including the implied warranties of merchantability and fitness for a particular purpose.
+
+7. INDEMNIFICATION
+Each Party shall defend and indemnify the other against third-party claims arising from its gross negligence, willful misconduct, or breach of confidentiality, and Provider shall indemnify Customer against claims that the deliverables infringe a third party's intellectual property rights. Indemnification obligations are subject to prompt notice and reasonable cooperation.
+
+8. LIMITATION OF LIABILITY
+Except for breaches of confidentiality or data protection obligations, indemnification obligations, or a Party's gross negligence or willful misconduct, neither Party shall be liable for indirect, incidental, or consequential damages, and each Party's aggregate liability shall not exceed the fees paid or payable under the applicable SOW in the twelve (12) months preceding the claim.
+
+9. DATA PROTECTION
+Each Party shall comply with applicable data protection laws. Provider shall implement reasonable technical and organizational measures to protect Customer personal data and shall process such data only as necessary to provide the services and in accordance with Customer's documented instructions. Provider shall notify Customer without undue delay after becoming aware of a personal data breach affecting Customer personal data.
+
+10. INSURANCE
+During the term, Provider shall maintain, at its own expense, insurance coverage of types and in amounts consistent with industry standards for the services provided, including commercial general liability and, where applicable, professional liability (errors and omissions) and cyber liability coverage. Upon Customer's reasonable request, Provider shall furnish certificates of insurance evidencing such coverage.
+
+11. COMPLIANCE WITH LAWS AND ANTI-CORRUPTION
+Each Party shall comply with all laws and regulations applicable to its performance under this Agreement, including applicable anti-bribery and anti-corruption laws (such as the U.S. Foreign Corrupt Practices Act and the U.K. Bribery Act) and applicable economic sanctions and export-control laws. Neither Party shall offer, promise, or provide any improper payment or undue advantage in connection with this Agreement.
+
+12. AUDIT RIGHTS
+No more than once per twelve (12) month period, and upon at least thirty (30) days' prior written notice, Customer may audit Provider's records and controls relevant to Provider's compliance with this Agreement, during normal business hours and in a manner that does not unreasonably disrupt Provider's operations. Each Party shall bear its own costs of an audit unless the audit reveals a material breach, in which case Provider shall bear the reasonable costs of the audit.
+
+13. INDEPENDENT CONTRACTORS
+The Parties are independent contractors. Nothing in this Agreement creates a partnership, joint venture, agency, or employment relationship between the Parties, and neither Party has authority to bind the other.
+
+14. ASSIGNMENT AND CHANGE OF CONTROL
+Neither Party may assign or transfer this Agreement, in whole or in part, without the other Party's prior written consent, except that either Party may assign this Agreement in its entirety, upon written notice and without consent, to a successor in connection with a merger, acquisition, or sale of all or substantially all of its assets, provided the assignee assumes all obligations under this Agreement. Any assignment in violation of this Section is void.
+
+15. FORCE MAJEURE
+Neither Party shall be liable for any delay or failure to perform (other than payment obligations) to the extent caused by events beyond its reasonable control, including acts of God, natural disasters, war, terrorism, civil unrest, labor disputes, governmental action, epidemics, or failures of the internet or third-party utilities. The affected Party shall use reasonable efforts to mitigate and resume performance promptly.
+
+16. ORDER OF PRECEDENCE
+In the event of a conflict among the documents comprising this Agreement, the following order of precedence governs: (a) the applicable SOW or Order Form, solely with respect to its subject matter; (b) the body of this Agreement; and (c) any exhibits or attachments referenced herein, unless a document expressly states that it overrides this Agreement.
+
+17. DISPUTE RESOLUTION
+The Parties shall first attempt to resolve any dispute through good-faith negotiation between senior representatives. Unresolved disputes shall be referred to binding arbitration or to the courts of competent jurisdiction in the governing-law venue, at the Parties' election.
+
+18. GOVERNING LAW
+This Agreement shall be governed by the laws of the State of Delaware, without regard to its conflict-of-laws principles, and the Parties consent to the jurisdiction of the state and federal courts located therein.
+
+19. NOTICES
+All notices under this Agreement shall be in writing and delivered to the receiving Party's designated contact by personal delivery, nationally recognized courier, or email with confirmation of receipt, and shall be deemed given upon receipt. Either Party may update its notice contact by written notice to the other.
+
+20. ENTIRE AGREEMENT, AMENDMENT, WAIVER, AND SEVERABILITY
+This Agreement, together with its SOWs, Order Forms, exhibits, and attachments, constitutes the entire agreement between the Parties regarding its subject matter and supersedes all prior or contemporaneous agreements and understandings. No amendment is effective unless in writing and signed by authorized representatives of both Parties. A Party's failure to enforce any provision is not a waiver of its right to do so later. If any provision is held unenforceable, the remaining provisions remain in full force and effect, and the unenforceable provision shall be modified to the minimum extent necessary to make it enforceable.

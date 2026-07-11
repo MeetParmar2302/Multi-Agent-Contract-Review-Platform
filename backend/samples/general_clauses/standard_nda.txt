@@ -1,0 +1,42 @@
+MUTUAL NON-DISCLOSURE AGREEMENT
+
+This Mutual Non-Disclosure Agreement ("Agreement") is entered into by and between the two parties identified in the signature block (each a "Party" and together the "Parties") to protect Confidential Information exchanged in connection with a potential or existing business relationship.
+
+1. CONFIDENTIALITY
+Each Party may disclose to the other certain non-public business, technical, or financial information ("Confidential Information"). The receiving Party shall use the same degree of care it uses to protect its own confidential information, and no less than a reasonable degree of care, to prevent the unauthorized use or disclosure of the disclosing Party's Confidential Information. Confidential Information shall be used solely for the purpose of evaluating or carrying out the business relationship.
+
+2. EXCLUSIONS
+Confidential Information does not include information that is or becomes publicly available through no fault of the receiving Party, was rightfully known to the receiving Party before disclosure, is independently developed without use of the Confidential Information, or is rightfully received from a third party without a duty of confidentiality.
+
+3. COMPELLED DISCLOSURE
+The receiving Party may disclose Confidential Information to the extent required by law, regulation, or valid legal process, provided that, where legally permitted, it gives the disclosing Party prompt prior written notice and reasonable cooperation so the disclosing Party may seek a protective order or other appropriate remedy. Any Confidential Information so disclosed remains subject to this Agreement for all other purposes.
+
+4. TERM
+This Agreement commences on the Effective Date and continues for two (2) years. The confidentiality obligations with respect to Confidential Information shall survive for a period of three (3) years following its disclosure.
+
+5. RETURN OF MATERIALS
+Upon the disclosing Party's written request or upon termination of this Agreement, the receiving Party shall promptly return or destroy all Confidential Information in its possession, including all copies, and certify such destruction in writing upon request.
+
+6. REMEDIES
+Each Party acknowledges that unauthorized disclosure of Confidential Information may cause irreparable harm for which monetary damages may be inadequate, and that the disclosing Party shall be entitled to seek injunctive or equitable relief in addition to any other remedies available at law.
+
+7. NO LICENSE
+Nothing in this Agreement grants either Party any right or license, by implication or otherwise, to any intellectual property of the other Party except as expressly set forth herein.
+
+8. NO WARRANTY
+All Confidential Information is provided "as is." Neither Party makes any representation or warranty, express or implied, as to the accuracy or completeness of its Confidential Information, and neither Party shall have any liability arising from the other Party's use of or reliance on the Confidential Information except as expressly provided in this Agreement.
+
+9. NO OBLIGATION
+Nothing in this Agreement obligates either Party to proceed with any transaction or business relationship, and each Party may, in its sole discretion, terminate discussions at any time. This Agreement does not create any agency, partnership, or joint venture between the Parties.
+
+10. ASSIGNMENT
+Neither Party may assign or transfer this Agreement without the other Party's prior written consent, except to a successor in connection with a merger, acquisition, or sale of all or substantially all of its assets, provided the assignee assumes all obligations under this Agreement. Any assignment in violation of this Section is void.
+
+11. NOTICES
+All notices under this Agreement shall be in writing and delivered to the receiving Party's designated contact by personal delivery, nationally recognized courier, or email with confirmation of receipt, and shall be deemed given upon receipt.
+
+12. GOVERNING LAW
+This Agreement shall be governed by and construed in accordance with the laws of the State of Delaware, without regard to its conflict-of-laws principles, and the Parties submit to the non-exclusive jurisdiction of the courts located therein.
+
+13. ENTIRE AGREEMENT, AMENDMENT, WAIVER, AND SEVERABILITY
+This Agreement constitutes the entire agreement between the Parties regarding its subject matter and supersedes all prior or contemporaneous agreements and understandings relating to it. No amendment is effective unless in writing and signed by both Parties. A Party's failure to enforce any provision is not a waiver of its right to do so later. If any provision is held unenforceable, the remaining provisions remain in full force and effect, and the unenforceable provision shall be modified to the minimum extent necessary to make it enforceable.

@@ -1,0 +1,63 @@
+SOFTWARE AS A SERVICE AGREEMENT
+
+This Software as a Service Agreement ("Agreement") is entered into by and between the provider of the cloud service ("Provider") and the subscribing customer ("Customer") and governs Customer's access to and use of Provider's subscription-based software platform ("Service").
+
+1. ACCESS AND SUBSCRIPTION
+Provider grants Customer a non-exclusive, non-transferable right to access and use the Service during the subscription term described in the applicable Order Form, solely for Customer's internal business purposes and subject to the usage limits stated therein.
+
+2. SERVICE LEVEL AGREEMENT
+Provider will use commercially reasonable efforts to make the Service available at least 99.9% of the time each calendar month, excluding scheduled maintenance and events beyond Provider's reasonable control. If Provider fails to meet this commitment, Customer shall be entitled to service credits as Customer's sole remedy as described in the SLA exhibit.
+
+3. ACCEPTABLE USE
+Customer shall not, and shall not permit any user to, (a) use the Service in violation of applicable law or to infringe the rights of others; (b) reverse engineer, decompile, or attempt to derive the source code of the Service except to the extent permitted by law; (c) resell, sublicense, or provide the Service to third parties except as expressly authorized; or (d) introduce malicious code or attempt to gain unauthorized access to the Service or its underlying systems.
+
+4. PAYMENT TERMS
+Customer shall pay subscription fees as set out in the Order Form. Undisputed invoices are due within thirty (30) days. Fees for the renewal term may be adjusted by Provider with at least sixty (60) days' prior written notice before the renewal date. Customer is responsible for applicable sales, use, value-added, and similar transaction taxes, excluding taxes on Provider's net income.
+
+5. TERM AND TERMINATION
+The initial subscription term is set out in the Order Form and renews for successive equal terms unless either Party gives notice of non-renewal at least thirty (30) days before the end of the then-current term. Either Party may terminate for the other's uncured material breach after a fifteen (15) day cure period.
+
+6. DATA PROTECTION
+Provider shall process Customer personal data only to provide the Service and in accordance with Customer's instructions and applicable data protection laws. Provider shall maintain appropriate technical and organizational security measures and shall notify Customer without undue delay upon becoming aware of a personal data breach. Customer retains all ownership of Customer data.
+
+7. DATA EXPORT AND DELETION
+During the subscription term and for a period of thirty (30) days following expiration or termination, Provider shall make Customer data available for export in a commonly used format upon Customer's request. After that period, Provider shall delete or anonymize Customer data in its possession in accordance with its data-retention practices and applicable law, except for copies required to be retained by law or held in routine backups that are deleted in the ordinary course.
+
+8. INTELLECTUAL PROPERTY
+As between the Parties, Provider and its licensors own all right, title, and interest in and to the Service, including all software, documentation, and related intellectual property, and all improvements thereto. Customer owns all Customer data. No rights are granted to Customer other than the limited access rights expressly set forth in this Agreement. If Customer provides feedback or suggestions, Provider may use them without restriction.
+
+9. CONFIDENTIALITY
+Each Party shall protect the other's Confidential Information with at least reasonable care and use it only as needed under this Agreement. These obligations survive termination for three (3) years.
+
+10. WARRANTY
+Provider warrants that the Service will perform materially in accordance with its documentation. Except as expressly stated, the Service is provided "as is" and Provider disclaims all other warranties, including implied warranties of merchantability and fitness for a particular purpose.
+
+11. INDEMNIFICATION
+Provider shall defend and indemnify Customer against third-party claims that the Service, as provided and used in accordance with this Agreement, infringes a third party's intellectual property rights, and shall pay damages and reasonable costs finally awarded or agreed in settlement. Customer shall defend and indemnify Provider against third-party claims arising from Customer data or Customer's use of the Service in violation of this Agreement. Indemnification obligations are subject to prompt notice, reasonable cooperation, and the indemnifying Party's control of the defense.
+
+12. LIMITATION OF LIABILITY
+Except for breaches of confidentiality or data protection obligations, indemnification obligations, or a Party's gross negligence or willful misconduct, neither Party shall be liable for indirect or consequential damages, and each Party's aggregate liability shall not exceed the fees paid or payable by Customer in the twelve (12) months preceding the claim.
+
+13. SUSPENSION
+Provider may suspend access to the Service for non-payment of undisputed fees after notice, or to address a material security risk, restoring access promptly once the cause is resolved.
+
+14. INSURANCE
+During the term, Provider shall maintain, at its own expense, insurance coverage of types and in amounts consistent with industry standards for cloud service providers, including commercial general liability and cyber/technology errors-and-omissions coverage. Upon Customer's reasonable request, Provider shall furnish certificates of insurance evidencing such coverage.
+
+15. COMPLIANCE WITH LAWS AND ANTI-CORRUPTION
+Each Party shall comply with all laws and regulations applicable to its performance under this Agreement, including applicable anti-bribery and anti-corruption laws and applicable economic sanctions and export-control laws.
+
+16. FORCE MAJEURE
+Neither Party shall be liable for any delay or failure to perform (other than payment obligations) to the extent caused by events beyond its reasonable control, including acts of God, natural disasters, war, terrorism, civil unrest, labor disputes, governmental action, epidemics, or failures of the internet or third-party utilities. The affected Party shall use reasonable efforts to mitigate and resume performance promptly.
+
+17. ASSIGNMENT AND CHANGE OF CONTROL
+Neither Party may assign or transfer this Agreement without the other Party's prior written consent, except that either Party may assign this Agreement in its entirety, upon written notice and without consent, to a successor in connection with a merger, acquisition, or sale of all or substantially all of its assets, provided the assignee assumes all obligations under this Agreement. Any assignment in violation of this Section is void.
+
+18. GOVERNING LAW
+This Agreement shall be governed by the laws of the State of Delaware, without regard to its conflict-of-laws principles, and the Parties submit to the jurisdiction of the courts located therein.
+
+19. NOTICES
+All notices under this Agreement shall be in writing and delivered to the receiving Party's designated contact by personal delivery, nationally recognized courier, or email with confirmation of receipt, and shall be deemed given upon receipt.
+
+20. ENTIRE AGREEMENT, AMENDMENT, WAIVER, AND SEVERABILITY
+This Agreement, together with its Order Forms and exhibits, constitutes the entire agreement between the Parties regarding its subject matter and supersedes all prior or contemporaneous agreements and understandings. No amendment is effective unless in writing and signed by authorized representatives of both Parties. A Party's failure to enforce any provision is not a waiver of its right to do so later. If any provision is held unenforceable, the remaining provisions remain in full force and effect, and the unenforceable provision shall be modified to the minimum extent necessary to make it enforceable.

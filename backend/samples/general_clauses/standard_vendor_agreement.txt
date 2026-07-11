@@ -1,0 +1,51 @@
+VENDOR SUPPLY AGREEMENT
+
+This Vendor Supply Agreement ("Agreement") is entered into by and between the supplier ("Vendor") and the purchasing company ("Buyer") for the supply of goods and related deliverables described in purchase orders issued under this Agreement.
+
+1. PURCHASE ORDERS
+Buyer may order goods by issuing purchase orders referencing this Agreement. Each accepted purchase order is governed by this Agreement, which controls in the event of any conflict with pre-printed terms on a purchase order.
+
+2. DELIVERY
+Vendor shall deliver the goods to the location and by the date specified in the applicable purchase order. Title and risk of loss pass to Buyer upon delivery and acceptance. Vendor shall notify Buyer promptly of any anticipated delay.
+
+3. PAYMENT TERMS
+Buyer shall pay undisputed invoices within thirty (30) days of the later of receipt of a correct invoice or acceptance of the goods. Prices are as stated in the applicable purchase order and are inclusive of standard packaging unless otherwise agreed. Buyer is responsible for applicable sales, use, value-added, and similar transaction taxes, excluding taxes on Vendor's net income.
+
+4. WARRANTY
+Vendor warrants that the goods will be new, free from defects in materials and workmanship, conform to the agreed specifications, and be free of liens. Buyer may reject non-conforming goods within a reasonable inspection period and require replacement or refund.
+
+5. INSPECTION AND ACCEPTANCE
+Buyer may inspect goods upon delivery. Acceptance does not waive Buyer's warranty rights. Non-conforming goods may be returned at Vendor's expense.
+
+6. INDEMNIFICATION
+Vendor shall defend and indemnify Buyer against third-party claims arising from (a) death, personal injury, or property damage caused by defects in the goods; (b) the goods' infringement of a third party's intellectual property rights; and (c) Vendor's gross negligence, willful misconduct, or violation of applicable law. Buyer shall indemnify Vendor against claims arising from Buyer's misuse of the goods or Buyer's specifications where the goods were manufactured to those specifications. Indemnification obligations are subject to prompt notice, reasonable cooperation, and the indemnifying Party's control of the defense.
+
+7. INSURANCE
+During the term, Vendor shall maintain, at its own expense, insurance coverage of types and in amounts consistent with industry standards for the goods supplied, including commercial general liability and product liability coverage. Upon Buyer's reasonable request, Vendor shall furnish certificates of insurance evidencing such coverage.
+
+8. CONFIDENTIALITY
+Each Party shall protect the other's Confidential Information using at least a reasonable degree of care and use it only as needed under this Agreement. These obligations survive termination for three (3) years.
+
+9. COMPLIANCE WITH LAWS AND ANTI-CORRUPTION
+Each Party shall comply with all laws and regulations applicable to its performance under this Agreement, including applicable product-safety, anti-bribery and anti-corruption, and economic-sanctions and export-control laws. Vendor warrants that the goods are produced in compliance with applicable labor and environmental laws.
+
+10. LIMITATION OF LIABILITY
+Except for breaches of warranty, confidentiality obligations, indemnification obligations, or a Party's gross negligence or willful misconduct, neither Party shall be liable for indirect or consequential damages, and each Party's aggregate liability shall not exceed the amounts paid under the applicable purchase order in the twelve (12) months preceding the claim.
+
+11. FORCE MAJEURE
+Neither Party shall be liable for any delay or failure to perform (other than payment obligations) to the extent caused by events beyond its reasonable control, including acts of God, natural disasters, war, terrorism, civil unrest, labor disputes, governmental action, epidemics, or transportation or supply-chain disruptions. The affected Party shall use reasonable efforts to mitigate and resume performance promptly.
+
+12. TERM AND TERMINATION
+This Agreement continues until terminated. Either Party may terminate for convenience on thirty (30) days' written notice, or immediately for the other Party's uncured material breach after a fifteen (15) day cure period. Termination does not affect accepted purchase orders, which shall be fulfilled and paid in accordance with their terms.
+
+13. ASSIGNMENT
+Neither Party may assign or transfer this Agreement without the other Party's prior written consent, except that either Party may assign this Agreement in its entirety, upon written notice and without consent, to a successor in connection with a merger, acquisition, or sale of all or substantially all of its assets, provided the assignee assumes all obligations under this Agreement. Any assignment in violation of this Section is void.
+
+14. GOVERNING LAW
+This Agreement shall be governed by the laws of the State of Delaware, without regard to its conflict-of-laws principles, and the Parties submit to the jurisdiction of the courts located therein.
+
+15. NOTICES
+All notices under this Agreement shall be in writing and delivered to the receiving Party's designated contact by personal delivery, nationally recognized courier, or email with confirmation of receipt, and shall be deemed given upon receipt.
+
+16. ENTIRE AGREEMENT, AMENDMENT, WAIVER, AND SEVERABILITY
+This Agreement, together with accepted purchase orders and exhibits, constitutes the entire agreement between the Parties regarding its subject matter and supersedes all prior or contemporaneous agreements and understandings. No amendment is effective unless in writing and signed by authorized representatives of both Parties. A Party's failure to enforce any provision is not a waiver of its right to do so later. If any provision is held unenforceable, the remaining provisions remain in full force and effect, and the unenforceable provision shall be modified to the minimum extent necessary to make it enforceable.

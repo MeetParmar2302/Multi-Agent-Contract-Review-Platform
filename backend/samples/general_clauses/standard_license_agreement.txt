@@ -1,0 +1,54 @@
+SOFTWARE LICENSE AGREEMENT
+
+This Software License Agreement ("Agreement") is entered into by and between the licensor of the software ("Licensor") and the licensee ("Licensee") and governs Licensee's use of the licensed software ("Software").
+
+1. GRANT OF LICENSE
+Subject to the terms of this Agreement and payment of the applicable fees, Licensor grants Licensee a non-exclusive, non-transferable license to install and use the Software for Licensee's internal business purposes during the license term.
+
+2. RESTRICTIONS
+Licensee shall not copy, modify, distribute, sublicense, rent, lease, or create derivative works of the Software, nor reverse engineer, decompile, or disassemble it except to the extent permitted by applicable law. The Software may not be used to provide services to third parties unless expressly authorized.
+
+3. FEES
+Licensee shall pay the license fees set out in the applicable order. Undisputed fees are due within thirty (30) days of the invoice date. All fees are non-refundable except as expressly stated in this Agreement. Licensee is responsible for applicable sales, use, value-added, and similar transaction taxes, excluding taxes on Licensor's net income.
+
+4. SUPPORT AND MAINTENANCE
+Support and maintenance, including updates and error corrections, are provided only if and as set out in the applicable order or a separate support exhibit. Unless expressly purchased, Licensor has no obligation to provide support, maintenance, updates, or upgrades. Any updates provided are licensed under the terms of this Agreement unless accompanied by separate terms.
+
+5. INTELLECTUAL PROPERTY
+The Software and all intellectual property rights therein remain the exclusive property of Licensor. No rights are granted other than the limited license expressly set forth in this Agreement.
+
+6. CONFIDENTIALITY
+Each Party shall protect the other's Confidential Information using at least a reasonable degree of care and use it only as needed under this Agreement. The Software, its documentation, and its non-public features are Licensor's Confidential Information. These obligations survive termination for three (3) years.
+
+7. WARRANTY
+Licensor warrants that, for ninety (90) days from delivery, the Software will perform materially in accordance with its documentation. Except as expressly stated, the Software is provided "as is" and Licensor disclaims all other warranties, including implied warranties of merchantability and fitness for a particular purpose.
+
+8. INDEMNIFICATION
+Licensor shall defend and indemnify Licensee against third-party claims that the Software, as provided and used in accordance with this Agreement, infringes a third party's intellectual property rights, and shall pay damages and reasonable costs finally awarded or agreed in settlement. If the Software becomes, or in Licensor's opinion is likely to become, subject to an infringement claim, Licensor may at its option procure the right to continue use, modify the Software to be non-infringing, or terminate the license and refund prepaid, unused fees. Licensee shall indemnify Licensor against claims arising from Licensee's use of the Software in violation of this Agreement. Indemnification obligations are subject to prompt notice, reasonable cooperation, and the indemnifying Party's control of the defense.
+
+9. LIMITATION OF LIABILITY
+Except for Licensee's breach of the license scope or Section 2 (Restrictions), breaches of confidentiality, indemnification obligations, or a Party's gross negligence or willful misconduct, neither Party shall be liable for indirect, incidental, or consequential damages, and each Party's total aggregate liability under this Agreement shall not exceed the license fees paid by Licensee in the twelve (12) months preceding the claim.
+
+10. AUDIT AND LICENSE COMPLIANCE
+No more than once per twelve (12) month period, and upon at least thirty (30) days' prior written notice, Licensor may audit Licensee's use of the Software to verify compliance with the license scope, during normal business hours and in a manner that does not unreasonably disrupt Licensee's operations. If an audit reveals underpayment or use beyond the licensed scope, Licensee shall promptly pay the applicable fees and the reasonable costs of the audit.
+
+11. COMPLIANCE WITH LAWS AND EXPORT CONTROL
+Each Party shall comply with all laws and regulations applicable to its performance under this Agreement, including applicable export-control and economic-sanctions laws. Licensee shall not export, re-export, or use the Software in violation of such laws.
+
+12. TERM AND TERMINATION
+This Agreement remains in effect for the license term unless terminated earlier. Either Party may terminate for the other Party's uncured material breach after a fifteen (15) day cure period. Upon termination, Licensee shall cease all use of the Software and destroy all copies.
+
+13. ASSIGNMENT
+Neither Party may assign or transfer this Agreement without the other Party's prior written consent, except that either Party may assign this Agreement in its entirety, upon written notice and without consent, to a successor in connection with a merger, acquisition, or sale of all or substantially all of its assets, provided the assignee assumes all obligations under this Agreement. Any assignment in violation of this Section is void.
+
+14. FORCE MAJEURE
+Neither Party shall be liable for any delay or failure to perform (other than payment obligations) to the extent caused by events beyond its reasonable control, including acts of God, natural disasters, war, terrorism, civil unrest, labor disputes, governmental action, epidemics, or failures of the internet or third-party utilities. The affected Party shall use reasonable efforts to mitigate and resume performance promptly.
+
+15. GOVERNING LAW
+This Agreement shall be governed by the laws of the State of Delaware, without regard to its conflict-of-laws principles, and the Parties submit to the jurisdiction of the courts located therein.
+
+16. NOTICES
+All notices under this Agreement shall be in writing and delivered to the receiving Party's designated contact by personal delivery, nationally recognized courier, or email with confirmation of receipt, and shall be deemed given upon receipt.
+
+17. ENTIRE AGREEMENT, AMENDMENT, WAIVER, AND SEVERABILITY
+This Agreement, together with its orders and exhibits, constitutes the entire agreement between the Parties regarding its subject matter and supersedes all prior or contemporaneous agreements and understandings. No amendment is effective unless in writing and signed by authorized representatives of both Parties. A Party's failure to enforce any provision is not a waiver of its right to do so later. If any provision is held unenforceable, the remaining provisions remain in full force and effect, and the unenforceable provision shall be modified to the minimum extent necessary to make it enforceable.
