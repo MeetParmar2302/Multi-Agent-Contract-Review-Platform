@@ -1,4 +1,4 @@
-# Recursive Minds — Contract Review Agent
+# Multi Agent Contract Review Platform
 
 A multi-agent contract review platform. Upload a contract (PDF / DOCX / TXT / MD), and a pipeline of specialized agents extracts the text, splits it into clauses, classifies each clause against the **41 CUAD labels** (RAG + LLM), routes work to **legal / compliance / financial** agents (in parallel), detects **missing / weak clauses** against standard templates, and produces a decision-ready **executive summary**. Every agent thought streams live into the **Workspace**; portfolio and drill-down views live in **Analytics**. All LLM calls can be traced in **Langfuse**.
 
